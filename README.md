@@ -4,7 +4,7 @@ One static page. No framework, no build step, no environment variables.
 
 ## What's inside
 - `index.html`: the whole site (styles, motion and form code are inside it)
-- `img/`: photos. The walkthrough video is embedded from Vimeo (no local video file)
+- `img/`, `video/walkthrough.mp4`: photos and the walkthrough video
 - `AZSchoolsForSale-Brochure.pdf`: the brochure download
 - `vercel.json`: keeps search engines out until launch
 - `robots.txt`, `sitemap.xml`: for Google
