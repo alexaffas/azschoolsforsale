@@ -58,9 +58,9 @@ p{margin:0 0 1em}
 .pv b{color:var(--cop2);font-weight:600}
 
 /* header */
-header{position:fixed;left:0;right:0;top:0;z-index:60;color:#fff;transition:background .4s,color .4s,top .4s,box-shadow .4s}
+header{position:fixed;left:0;right:0;top:34px;z-index:60;color:#fff;transition:background .4s,color .4s,top .4s,box-shadow .4s}
 header.sc{top:0;background:rgba(251,248,242,.95);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--ink);box-shadow:0 1px 0 var(--line)}
-body:has(>.pv) header:not(.sc){top:34px}@media(max-width:700px){body:has(>.pv) header:not(.sc){top:52px}}
+@media(max-width:700px){header{top:52px}}
 .hd{display:flex;align-items:center;gap:26px;height:71px}
 .logo{display:flex;align-items:center;gap:16px;text-decoration:none;margin-right:auto}
 .logo .wm{font:700 18px/1 var(--body);letter-spacing:-.01em;white-space:nowrap}.logo .wm span{color:var(--cop2)}header.sc .logo .wm span{color:var(--cop)}
@@ -746,7 +746,7 @@ h1,h2,h3{line-height:round(1.02em,1px)}
     <div class="eb"><span class="n">06 ·</span>Gallery</div>
     <h2 class="fx-wipe">Every angle, <em>before you visit</em></h2>
     <div class="gal" id="gal"></div>
-    <div class="video rv has-vid" style="aspect-ratio:16/9;display:block"><video src="video/walkthrough.mp4" poster="img/walkthrough-poster.webp" controls muted playsinline preload="metadata" style="width:100%;height:100%;display:block;object-fit:cover;background:#0c1626"></video></div>
+    <div class="rv" style="margin-top:12px"><div style="padding:56.25% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/1256018887?h=6627ddb3e5&amp;autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="walkthrough"></iframe></div><script src="https://player.vimeo.com/api/player.js"></script></div>
   </div>
 </section>
 
@@ -769,15 +769,15 @@ h1,h2,h3{line-height:round(1.02em,1px)}
       <div class="eb"><span class="n">07 ·</span>Brochure</div>
       <h2 class="fx-words">The offering <em>brochure</em></h2>
       <p class="lede" style="margin:20px 0 28px">Ten pages: the campus at a glance, classrooms, cafeteria and kitchen, the floor plan, outdoors, the site plan, the location and how to reach Alex. Download it now, no form needed.</p>
-      <a class="cover" href="AZSchoolsForSale-Brochure.pdf?v=1223" download="AZSchoolsForSale-Brochure.pdf" data-dl aria-label="Download the offering brochure, PDF">
+      <a class="cover" href="AZSchoolsForSale-Brochure.pdf?v=1221" download="AZSchoolsForSale-Brochure.pdf" data-dl aria-label="Download the offering brochure, PDF">
         <span class="bk">
-          <img class="pg p3" src="img/brochure-p3.webp?v=1223" alt="" loading="lazy">
-          <img class="pg p2" src="img/brochure-p2.webp?v=1223" alt="" loading="lazy">
-          <span class="cv"><img src="img/brochure-cover.webp?v=1223" alt="Cover of the offering brochure" loading="lazy"><i></i><b></b></span>
+          <img class="pg p3" src="img/brochure-p3.webp?v=1221" alt="" loading="lazy">
+          <img class="pg p2" src="img/brochure-p2.webp?v=1221" alt="" loading="lazy">
+          <span class="cv"><img src="img/brochure-cover.webp?v=1221" alt="Cover of the offering brochure" loading="lazy"><i></i><b></b></span>
           <span class="tag">10 pages</span>
         </span>
       </a>
-      <a class="btn dark" href="AZSchoolsForSale-Brochure.pdf?v=1223" download="AZSchoolsForSale-Brochure.pdf" data-dl>Download the brochure <small style="opacity:.75;font-weight:400">PDF, 6 MB</small> <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 3v10M5 9l5 5 5-5M4 17h12"/></svg></a>
+      <a class="btn dark" href="AZSchoolsForSale-Brochure.pdf?v=1221" download="AZSchoolsForSale-Brochure.pdf" data-dl>Download the brochure <small style="opacity:.75;font-weight:400">PDF, 3 MB</small> <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 3v10M5 9l5 5 5-5M4 17h12"/></svg></a>
       <p class="fine" id="dlMsg" role="status" style="margin-top:10px;min-height:1.4em"></p>
     </div>
     <form class="f rv" id="fBro" novalidate>
