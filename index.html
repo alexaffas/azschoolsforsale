@@ -578,6 +578,40 @@ html[data-look=orange] .cs .aff:hover{border-color:rgba(191,63,12,.5);background
 /* Round 7: same line heights in Safari and Chrome */
 .lede,.ovw li,.walk .d,.hero p,.cta p,.moment .cap p,.tour .txt p,footer .tag{line-height:1.64;line-height:round(1.64em,1px)}
 h1,h2,h3{line-height:round(1.02em,1px)}
+.zn{background:#fff}
+.zn-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:end}
+.zn-head .lede{margin-top:0!important}
+.zn-tag{display:flex;flex-wrap:wrap;gap:14px 40px;margin-top:26px;padding-top:20px;border-top:1px solid rgba(20,33,58,.16)}
+.zn-tag small,.rt-h{display:block;font:600 10.5px var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--acc)}
+.zn-tag b{display:block;font:500 34px/1.05 var(--serif);color:var(--ink);margin-top:6px}
+.zn-tag span{display:block;font-size:13.5px;color:var(--muted);margin-top:4px}
+.zn-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:clamp(34px,4.4vw,56px)}
+.zc{background:var(--linen);border-radius:34px 0 34px 0;padding:28px 24px 26px}
+.zc svg{width:30px;height:30px;stroke:var(--acc);fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.zc h3{font-size:clamp(23px,1.9vw,27px);margin:14px 0 12px;color:var(--ink)}
+.zc ul{list-style:none;margin:0;padding:0}
+.zc li{font-size:15px;line-height:1.5;color:var(--slate);padding:8px 0;border-top:1px solid rgba(20,33,58,.1)}
+.zc sup,.zn-fine sup{color:var(--acc);font-weight:700;font-size:.72em;margin-left:1px}
+.zn-fine{font-size:13.5px;line-height:1.6;color:var(--muted);margin:26px 0 0;max-width:62em}
+.reach{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(26px,4vw,56px);align-items:start;margin-top:clamp(30px,3.6vw,46px);padding-top:clamp(26px,3vw,38px);border-top:1px solid rgba(20,33,58,.18)}
+.rmap{margin:0;max-width:500px}
+.rmap-svg{display:block;width:100%;height:auto;border-radius:30px 0 30px 0;box-shadow:0 18px 40px -28px rgba(20,33,58,.55)}
+.rmap figcaption{font-size:12px;color:var(--dark);opacity:.75;margin-top:10px}
+.rm-c{font:700 15px var(--body);fill:#13203A}
+.rm-p{font:600 13.5px var(--body);fill:#13203A}
+.rm-s{font:500 12px var(--body);fill:#4C566B}
+.rm-c,.rm-p,.rm-s{paint-order:stroke;stroke:#FBF6EC;stroke-width:4px;stroke-linejoin:round}
+.rm-sh{font:700 11.5px var(--body);fill:#fff;letter-spacing:.02em}
+.rlist .eb{margin-bottom:14px}
+.rt-h{color:#6E470C;margin:18px 0 4px}
+.rt{list-style:none;margin:0;padding:0}
+.rt li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:9px 0;border-bottom:1px solid rgba(43,42,42,.16);font-size:15px;color:var(--dark)}
+.rt li span{min-width:0;flex:1 1 auto}.rt b{flex:0 0 auto}
+.rt b{font:500 19px/1.2 var(--serif);color:var(--dark);text-align:right;white-space:nowrap}
+.rlist .src{margin-top:14px;font-size:12px;color:var(--dark);opacity:.75}
+@media(max-width:1020px){.zn-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.zn-head{grid-template-columns:1fr;align-items:start}.reach{grid-template-columns:1fr}.rmap{max-width:520px}}
+@media(max-width:600px){.zn-grid{grid-template-columns:1fr}.zc{border-radius:26px 0 26px 0}.rt li{font-size:14.5px;gap:12px}.rt b{font-size:18px}.rt-fw li{flex-direction:column;align-items:flex-start;gap:2px}.rt-fw b{text-align:left}}
 </style>
 </head>
 <body>
@@ -589,7 +623,7 @@ h1,h2,h3{line-height:round(1.02em,1px)}
       <a class="la" href="https://affire.co" target="_blank" rel="noopener" aria-label="AFFIRE Commercial Real Estate (opens in a new tab)"><img class="lt" src="img/affire-light.webp" alt="" height="30"><img class="dk" src="img/affire.webp" alt="" height="30"></a>
     </div>
     <nav class="top" aria-label="Main">
-      <a href="#overview">The campus</a><a href="#site">Site walk</a><a href="#inside">Inside</a><a href="#location">Location</a><a href="#gallery">Gallery</a><a href="#brochure">Brochure</a>
+      <a href="#overview">The campus</a><a href="#site">Site walk</a><a href="#inside">Inside</a><a href="#zoning">Zoning</a><a href="#location">Location</a><a href="#gallery">Gallery</a><a href="#brochure">Brochure</a>
     </nav>
     <a class="btn solid call" href="tel:+14805162046" aria-label="Call Alex at (480) 516-2046"><span class="cinders" aria-hidden="true"><span class="c-rim"></span><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span class="t"><small>Call Alex</small><b>(480) 516-2046</b></span></a>
     <button class="mb" id="mb" aria-expanded="false" aria-controls="ov"><span class="bars"></span>Menu</button>
@@ -599,7 +633,7 @@ h1,h2,h3{line-height:round(1.02em,1px)}
 <div class="ov" id="ov" role="dialog" aria-modal="true" aria-label="Site menu">
   <button class="x" id="ovX">Close</button>
   <nav aria-label="Site sections">
-    <a href="#overview">The campus</a><a href="#site">Site walk</a><a href="#inside">Inside</a><a href="#location">Location</a><a href="#gallery">Gallery</a><a href="#brochure">Brochure</a><a href="#contact">Contact</a>
+    <a href="#overview">The campus</a><a href="#site">Site walk</a><a href="#inside">Inside</a><a href="#zoning">Zoning</a><a href="#location">Location</a><a href="#gallery">Gallery</a><a href="#brochure">Brochure</a><a href="#contact">Contact</a>
   </nav>
   <div class="meta"><span>Alex Affas, CCIM</span><a href="tel:+14805162046">(480) 516-2046</a><a href="https://affire.co" target="_blank" rel="noopener">affire.co ↗</a></div>
 </div>
@@ -706,10 +740,51 @@ h1,h2,h3{line-height:round(1.02em,1px)}
   </div>
 </section>
 
+<section id="zoning" class="band zn">
+  <div class="wrap">
+    <div class="zn-head">
+      <div class="rv">
+        <div class="eb"><span class="n">05 ·</span>Zoning &amp; uses</div>
+        <h2 class="fx-words">Zoned C-1, <em>open to more than schools</em></h2>
+      </div>
+      <div class="rv">
+        <p class="lede">The City of Phoenix zones the campus C-1, its Neighborhood Retail district, made for uses that sit well beside homes. Besides schools, the city's code lists places of worship, senior care and community groups among the uses the district can hold.</p>
+        <div class="zn-tag">
+          <div><small>Zoning</small><b>C-1</b><span>Neighborhood Retail</span></div>
+          <div><small>City</small><b>Phoenix</b><span>Zoning Ordinance, Section 622</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="zn-grid">
+      <article class="zc rv">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/><path d="M22 9v6"/></svg>
+        <h3>Education</h3>
+        <ul><li>Public schools</li><li>Private schools<sup>†</sup></li><li>Nursery schools</li><li>Schools for students with disabilities</li><li>Trade and business schools, including barber, beauty, dance, martial arts and real estate</li></ul>
+      </article>
+      <article class="zc rv">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 22V7.8L12 3l4 4.8V22"/><path d="M8 11.5L2.5 14.3V21a1 1 0 0 0 1 1h17a1 1 0 0 0 1-1v-6.7L16 11.5"/><path d="M10.2 22v-2.6a1.8 1.8 0 0 1 3.6 0V22"/><path d="M13.3 10a1.3 1.3 0 1 1-2.6 0a1.3 1.3 0 1 1 2.6 0"/></svg>
+        <h3>Worship &amp; community</h3>
+        <ul><li>Churches and other places of worship</li><li>Community organizations, private clubs and lodges<sup>†</sup></li><li>Private libraries</li></ul>
+      </article>
+      <article class="zc rv">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 14h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16"/><path d="m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9"/><path d="m2 15 6 6"/><path d="M19.5 8.5c.7-.7 1.5-1.6 1.5-2.7A2.73 2.73 0 0 0 16 4a2.78 2.78 0 0 0-5 1.8c0 1.2.8 2 1.5 2.8L16 12Z"/></svg>
+        <h3>Senior living &amp; care</h3>
+        <ul><li>Adult day care homes and centers</li><li>Nursing homes<sup>*</sup></li><li>Group homes and community residence centers<sup>*</sup></li><li>Multifamily housing, as allowed in the city's R-5 district</li></ul>
+      </article>
+      <article class="zc rv">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12h.01"/><path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><path d="M22 13a18.15 18.15 0 0 1-20 0"/><path d="M4 6h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/></svg>
+        <h3>Office &amp; services</h3>
+        <ul><li>Offices</li><li>Health clubs and fitness centers</li><li>Clinical and dental labs</li><li>Neighborhood retail and customer services</li></ul>
+      </article>
+    </div>
+    <p class="zn-fine"><sup>*</sup> Needs a use permit from the city. <sup>†</sup> Allowed with conditions. Zoning and uses are from the City of Phoenix zoning map and Zoning Ordinance, read December 2026. The site also carries conditions from an earlier rezoning. Buyers should confirm their planned use with the City of Phoenix Planning &amp; Development Department.</p>
+  </div>
+</section>
+
 <section id="location" class="linen" style="padding-bottom:clamp(62px,8.1vw,121px)">
   <div class="band" style="padding-bottom:56px">
     <div class="wrap">
-      <div class="eb"><span class="n">05 ·</span>Location</div>
+      <div class="eb"><span class="n">06 ·</span>Location</div>
       <h2 class="fx-slide">North Phoenix, <em>right on the I-17</em></h2>
       <p class="lede" style="margin-top:20px">The campus sits along the I-17 interstate with neighborhoods on every side, 13 miles from Taiwan Semiconductor Manufacturing Company (TSMC) and 11 miles from Grand Canyon University (GCU). The exact address is shared with qualified buyers.</p>
     </div>
@@ -725,10 +800,33 @@ h1,h2,h3{line-height:round(1.02em,1px)}
         <div>
           <div class="eb">Why this location</div>
           <h3>Where families already live, and where everyone drives past</h3>
-          <p>The campus sits on the I-17 interstate with established neighborhoods on every side, so it is easy to reach and easy to find. That mix is what a school needs to enroll, and what any other buyer needs to be seen.</p>
+          <p>The campus sits on the I-17 interstate with established neighborhoods on every side, so it is easy to reach and easy to find. Loop 101 is about a mile north, a hospital is five minutes away, and Valley Metro buses serve the area. That mix is what a school needs to enroll, and what any other buyer needs to be seen.</p>
         </div>
         <div class="stats">
           <div class="st"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2l3.5 20M17 2l-3.5 20M12 4v3M12 10v3M12 16v3"/></svg><small>Access</small><b>I-17 frontage</b></div><div class="st"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-9 9 9"/><path d="M6 9v12h12V9"/><path d="M10.5 21v-5h3v5"/></svg><small>Setting</small><b>Established neighborhoods</b></div><div class="st"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 21h20"/><rect x="4" y="9" width="16" height="12"/><rect x="3" y="5.5" width="18" height="3.5"/><path d="M10.5 21v-5h3v5"/><path d="M6.5 12h2.5v3H6.5zM15 12h2.5v3H15z"/></svg><small>Size</small><b>±43,418 SF</b></div><div class="st"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><small title="Taiwan Semiconductor Manufacturing Company">TSMC</small><b>13 miles</b></div><div class="st"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><small title="Grand Canyon University">GCU</small><b>11 miles</b></div><div class="st"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="11" rx="1"/><path d="M9 14v7M15 14v7M7 21h10"/></svg><small>Signage</small><b>Two monument signs</b></div>
+        </div>
+      </div>
+      <div class="reach">
+        <figure class="rmap"><img class="rmap-svg" src="img/area-map.webp?v=1226" srcset="img/area-map-s.webp?v=1226 1000w, img/area-map.webp?v=1226 1560w" sizes="(max-width: 600px) 92vw, 500px" width="1560" height="1536" loading="lazy" decoding="async" alt="Map of north Phoenix around the campus general area, with the I-17, Loop 101, Loop 303 and SR-51, and pins for HonorHealth (5 min), Deer Valley Airport (9 min), ASU West Valley (11 min), Desert Ridge (14 min) and TSMC (13 miles)"><figcaption>General area only. The exact address is shared with qualified buyers. Map data © OpenStreetMap contributors.</figcaption></figure>
+        <div class="rlist">
+          <div class="eb">Getting around</div>
+          <p class="rt-h">Freeways</p>
+          <ul class="rt rt-fw">
+            <li><span>I-17</span><b>Right on the frontage</b></li>
+            <li><span>Loop 101</span><b>About a mile north</b></li>
+            <li><span>Loop 303</span><b>About 10 miles north on the I-17</b></li>
+            <li><span>SR-51</span><b>East on Loop 101, by Desert Ridge</b></li>
+          </ul>
+          <p class="rt-h">Drive times</p>
+          <ul class="rt">
+            <li><span>HonorHealth Deer Valley Medical Center</span><b>5 min</b></li>
+            <li><span>Phoenix Deer Valley Airport</span><b>9 min</b></li>
+            <li><span>ASU West Valley campus</span><b>11 min</b></li>
+            <li><span>Desert Ridge Marketplace</span><b>14 min</b></li>
+            <li><span>Downtown Phoenix</span><b>25 min</b></li>
+            <li><span>Phoenix Sky Harbor Airport</span><b>27 min</b></li>
+          </ul>
+          <p class="src">Drive times from Google Maps, checked December 2026. They change with traffic.</p>
         </div>
       </div>
       <div class="demo">
@@ -743,7 +841,7 @@ h1,h2,h3{line-height:round(1.02em,1px)}
 
 <section id="gallery" class="band">
   <div class="wrap">
-    <div class="eb"><span class="n">06 ·</span>Gallery</div>
+    <div class="eb"><span class="n">07 ·</span>Gallery</div>
     <h2 class="fx-wipe">Every angle, <em>before you visit</em></h2>
     <div class="gal" id="gal"></div>
     <div class="video rv has-vid" style="display:block;aspect-ratio:auto;max-width:920px;margin:12px auto 0;background:#0c1626"><div style="padding:56.25% 0 0 0;position:relative;width:100%;"><iframe src="https://player.vimeo.com/video/1256018887?h=6627ddb3e5&amp;autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="walkthrough"></iframe></div><script src="https://player.vimeo.com/api/player.js"></script></div>
@@ -766,18 +864,18 @@ h1,h2,h3{line-height:round(1.02em,1px)}
 <section id="brochure" class="band mist">
   <div class="wrap formwrap">
     <div class="rv">
-      <div class="eb"><span class="n">07 ·</span>Brochure</div>
+      <div class="eb"><span class="n">08 ·</span>Brochure</div>
       <h2 class="fx-words">The offering <em>brochure</em></h2>
-      <p class="lede" style="margin:20px 0 28px">Ten pages: the campus at a glance, classrooms, cafeteria and kitchen, the floor plan, outdoors, the site plan, the location and how to reach Alex. Download it now, no form needed.</p>
-      <a class="cover" href="AZSchoolsForSale-Brochure.pdf?v=1223" download="AZSchoolsForSale-Brochure.pdf" data-dl aria-label="Download the offering brochure, PDF">
+      <p class="lede" style="margin:20px 0 28px">Twelve pages: the campus at a glance, classrooms, cafeteria and kitchen, the floor plan, outdoors, the site plan, the location, getting around, zoning and potential uses, and how to reach Alex. Download it now, no form needed.</p>
+      <a class="cover" href="AZSchoolsForSale-Brochure.pdf?v=1226" download="AZSchoolsForSale-Brochure.pdf" data-dl aria-label="Download the offering brochure, PDF">
         <span class="bk">
-          <img class="pg p3" src="img/brochure-p3.webp?v=1223" alt="" loading="lazy">
-          <img class="pg p2" src="img/brochure-p2.webp?v=1223" alt="" loading="lazy">
-          <span class="cv"><img src="img/brochure-cover.webp?v=1223" alt="Cover of the offering brochure" loading="lazy"><i></i><b></b></span>
-          <span class="tag">10 pages</span>
+          <img class="pg p3" src="img/brochure-p3.webp?v=1226" alt="" loading="lazy">
+          <img class="pg p2" src="img/brochure-p2.webp?v=1226" alt="" loading="lazy">
+          <span class="cv"><img src="img/brochure-cover.webp?v=1226" alt="Cover of the offering brochure" loading="lazy"><i></i><b></b></span>
+          <span class="tag">12 pages</span>
         </span>
       </a>
-      <a class="btn dark" href="AZSchoolsForSale-Brochure.pdf?v=1223" download="AZSchoolsForSale-Brochure.pdf" data-dl>Download the brochure <small style="opacity:.75;font-weight:400">PDF, 6 MB</small> <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 3v10M5 9l5 5 5-5M4 17h12"/></svg></a>
+      <a class="btn dark" href="AZSchoolsForSale-Brochure.pdf?v=1226" download="AZSchoolsForSale-Brochure.pdf" data-dl>Download the brochure <small style="opacity:.75;font-weight:400">PDF, 7 MB</small> <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 3v10M5 9l5 5 5-5M4 17h12"/></svg></a>
       <p class="fine" id="dlMsg" role="status" style="margin-top:10px;min-height:1.4em"></p>
     </div>
     <form class="f rv" id="fBro" novalidate>
@@ -802,7 +900,7 @@ h1,h2,h3{line-height:round(1.02em,1px)}
 <section id="contact" class="band">
   <div class="wrap formwrap">
     <div class="rv">
-      <div class="eb"><span class="n">08 ·</span>Contact</div>
+      <div class="eb"><span class="n">09 ·</span>Contact</div>
       <h2 class="fx-slide">Talk with the <em>listing broker</em></h2>
       <p class="lede" style="margin:20px 0 0">Questions, a tour or an offer. One broker to call, from the first walk-through to the final signature, and Alex answers these himself.</p>
       <div class="cacts"><a class="btn solid cta1" href="tel:+14805162046">Call (480) 516-2046</a><a class="btn line dk" href="#inquire" data-topic="Schedule a tour">Send a message</a></div>
@@ -846,7 +944,7 @@ h1,h2,h3{line-height:round(1.02em,1px)}
         <a class="lgl" href="https://affire.co" target="_blank" rel="noopener" aria-label="AFFIRE Commercial Real Estate (opens in a new tab)"><img class="lg" src="img/affire-light.webp" alt=""></a>
         <p class="about">Offered by Alex Affas, CCIM, Designated Broker at AFFIRE Commercial Real Estate. A knowledgeable, reliable guide at every step.</p>
       </div>
-      <div><h4>The property</h4><ul><li><a href="#overview">The campus</a></li><li><a href="#site">Site walk</a></li><li><a href="#inside">Inside</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#brochure">Brochure</a></li></ul></div>
+      <div><h4>The property</h4><ul><li><a href="#overview">The campus</a></li><li><a href="#site">Site walk</a></li><li><a href="#inside">Inside</a></li><li><a href="#zoning">Zoning &amp; uses</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#brochure">Brochure</a></li></ul></div>
       <div><h4>Listing broker</h4><ul><li>Alex Affas, CCIM</li><li><a href="tel:+14805162046">(480) 516-2046</a></li><li><a href="mailto:alex@affire.co">alex@affire.co</a></li></ul></div>
       <div><h4>AFFIRE</h4><ul><li><a href="https://affire.co" target="_blank" rel="noopener">affire.co ↗</a></li><li><a href="#inquire">Contact Alex</a></li></ul></div>
     </div>
