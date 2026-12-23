@@ -1060,7 +1060,7 @@ $$('figure',rooms).forEach(f=>{rio.observe(f);f.addEventListener('click',()=>lbO
    W3F_KEY: Alex's Web3Forms access key (web3forms.com). Empty = preview mode, nothing is sent.
    SHEET_URL: Alex's Apps Script web app URL (ends in /exec). Empty = email only, no sheet row. */
 const W3F_KEY='f92be2e6-50f9-4cd6-90de-3792268b75d0';
-const SHEET_URL='';
+const SHEET_URL='https://script.google.com/macros/s/AKfycbzR6-iMWY9Agn7Iz0RIPgzvsfoDU4ev0CcyLJwP1x6usDIn-wamHBsi7koDrtOjOydH/exec';
 /* ===== end of launch settings ===== */
 function wire(id,subj,ok){const f=$(id),m=$('.msg',f),b=$('button[type=submit]',f);
   const hp=document.createElement('input');hp.type='checkbox';hp.name='botcheck';hp.tabIndex=-1;hp.setAttribute('aria-hidden','true');hp.style.display='none';f.appendChild(hp);
