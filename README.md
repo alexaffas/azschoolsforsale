@@ -30,8 +30,8 @@ One static page. No framework, no build step, no environment variables.
 
 ## Forms (brochure request + contact)
 Both forms live in `index.html`. Near the bottom of the script are two settings:
-- `W3F_KEY`: the Web3Forms access key. **Right now it is Ascend's key**, so inquiries email Ascend (support@ascendcrm.io). After launch Ascend links Alex's email to it, or Alex makes his own free key at web3forms.com and it goes here.
-- `SHEET_URL`: where each inquiry is also logged as a sheet row. **Right now it is Ascend's test sheet.** To give Alex his own: follow the steps at the top of `forms/apps-script.gs` in Alex's Google account, paste his new `/exec` URL here, redeploy.
+- `W3F_KEY`: the Web3Forms access key. It is AFFIRE's own key, so inquiries go to the email on AFFIRE's Web3Forms account.
+- `SHEET_URL`: where each inquiry is also logged as a sheet row. It is empty for now (email only). To turn it on, follow the steps at the top of `forms/apps-script.gs` in Alex's Google account and paste the new `/exec` URL here.
 
 Leave a setting empty and that part just switches off (an empty `W3F_KEY` means the forms send nothing).
 
