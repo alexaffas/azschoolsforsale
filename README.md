@@ -6,7 +6,7 @@ One static page. No framework, no build step, no environment variables.
 - `index.html`: the whole site (styles, motion and form code are inside it)
 - `img/`: the photos (the walkthrough video plays from Alex's Vimeo, so no video file is included)
 - `AZSchoolsForSale-Brochure.pdf`: the brochure download
-- `vercel.json`: keeps search engines out until launch
+- `vercel.json`: Vercel settings (empty)
 - `robots.txt`, `sitemap.xml`: for Google
 - `forms/apps-script.gs`: the Google Sheet script for the inquiry log (it runs in Google, not on Vercel)
 
@@ -17,16 +17,7 @@ One static page. No framework, no build step, no environment variables.
    - Build Command: leave empty. Output Directory: leave empty (the root). Install Command: leave empty.
    - Environment variables: none.
 3. Deploy, then Settings > Domains > add `azschoolsforsale.com` (and `www`, redirecting to the main one).
-4. **Launch day only, once Alex says go.** Open the site to Google:
-   - `index.html`: delete the line `<meta name="robots" content="noindex, nofollow, noarchive">` (marked with a comment)
-   - `vercel.json`: replace everything with `{}`
-   - `robots.txt`: replace with these 3 lines:
-     ```
-     User-agent: *
-     Allow: /
-     Sitemap: https://azschoolsforsale.com/sitemap.xml
-     ```
-   Then redeploy, and submit the sitemap in Google Search Console.
+4. Launched to Google on Dec 23, 2026 (noindex removed, robots.txt open). The main address is `https://www.azschoolsforsale.com`; the version without `www` redirects to it.
 
 ## Forms (brochure request + contact)
 Both forms live in `index.html`. Near the bottom of the script are two settings:

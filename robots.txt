@@ -1,3 +1,3 @@
-# Until launch: block everything. On launch day replace this file with the 3 lines in README step 4.
 User-agent: *
-Disallow: /
+Allow: /
+Sitemap: https://www.azschoolsforsale.com/sitemap.xml
